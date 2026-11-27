@@ -5,7 +5,7 @@
   --bg: #ffffff;
   --card: #f5f6f8;
   --border: #e1e4e8;
-  --max: 960px;
+  --max: 1200px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -96,8 +96,7 @@ h3 { font-size: 1.05rem; margin: 0; }
 #work, #outreach {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  max-width: 700px;
+  gap: 1.25rem;
 }
 
 #work h2, #outreach h2 { grid-column: 1 / -1; margin-bottom: 0.25rem; }
